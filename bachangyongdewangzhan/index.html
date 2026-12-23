@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网站入口_聚合导航与直达链接_安全便捷的入口平台</title>
+<meta name="description" content="网站入口聚合平台，提供常用站点直达链接、分类导航与安全校验提示，帮助您快速找到可靠的网站入口并便捷访问。">
+<meta name="keywords" content="网站入口,网站导航,聚合入口,直达链接,网址导航">
+<meta name="author" content="网站入口">
+<meta property="og:title" content="网站入口_聚合导航与直达链接_安全便捷的入口平台">
+<meta property="og:description" content="网站入口聚合平台，提供常用站点直达链接、分类导航与安全校验提示，帮助您快速找到可靠的网站入口。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.rukou.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "网站入口",
+  "url": "https://www.rukou.example/",
+  "description": "网站入口聚合平台，提供常用站点直达链接、分类导航与安全校验提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "网站入口",
+    "url": "https://www.rukou.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rukou.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2563eb;
+  --brand-dark:#1d4ed8;
+  --brand-soft:#e8f0ff;
+  --accent:#0ea5a4;
+  --accent-soft:#e6f7f6;
+  --ink:#1b2434;
+  --ink-2:#44506b;
+  --ink-3:#6b7590;
+  --line:#dfe5f0;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,36,52,.08);
+  --shadow-sm:0 4px 14px rgba(27,36,52,.06);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;border-radius:6px}
+::selection{background:#c7dbff;color:#12285a}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:4.25rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.3rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(37,99,235,.35);
+}
+.logo small{
+  display:block;font-size:.66rem;font-weight:600;color:var(--ink-3);
+  letter-spacing:.14em;line-height:1;
+}
+.nav{margin-left:auto}
+.nav-list{
+  display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0;
+}
+.nav-link{
+  display:block;padding:.55rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav-link:hover{background:var(--brand-soft);color:var(--brand-dark);transform:translateY(-1px)}
+.nav-link.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:2.7rem;height:2.7rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  place-items:center;
+}
+.nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);margin:3px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(37,99,235,.16),transparent 60%),
+    radial-gradient(800px 380px at 92% 0%,rgba(14,165,164,.16),transparent 60%),
+    linear-gradient(180deg,#fbfdff 0%,var(--bg) 100%);
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#0b7f7e;
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent)}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;
+  margin:.2rem 0 1rem;letter-spacing:-.01em;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-2);font-size:1.05rem;max-width:44ch;margin:0}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(37,99,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 14px 26px rgba(37,99,235,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #c9d9f8}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:1.4rem;
+}
+.hero-card h2{font-size:1rem;margin:0 0 .2rem}
+.hero-card p{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem}
+.qlinks{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.qlink{
+  display:flex;align-items:center;gap:.55rem;
+  padding:.6rem .7rem;border-radius:12px;background:#f7faff;
+  border:1px solid #e7eefb;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.qlink:hover{background:var(--brand-soft);border-color:#bfd6fb;color:var(--brand-dark);transform:translateY(-2px)}
+.qlink i{
+  width:1.6rem;height:1.6rem;border-radius:8px;background:linear-gradient(135deg,#dbeafe,#cff5f4);
+  display:grid;place-items:center;font-style:normal;font-size:.72rem;color:var(--brand-dark);font-weight:800;flex:none;
+}
+
+/* ===== Sections ===== */
+section{padding:3.4rem 0}
+.section-head{max-width:56ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.4rem 0 .5rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.1em;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.25rem .65rem;border-radius:6px;
+}
+.alt{background:#fff}
+
+/* ===== Filter bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+}
+.chip{
+  padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.88rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:#b9d1fa;color:var(--brand-dark);background:#f5f9ff}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(37,99,235,.25)}
+.search-wrap{position:relative;margin-left:auto;min-width:min(100%,15rem);flex:1 1 15rem;max-width:21rem}
+.search-wrap input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 4px rgba(37,99,235,.12)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-3);font-size:1.05rem;line-height:1;
+}
+.no-result{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+.no-result.show{display:block}
+
+/* ===== Entry grid ===== */
+.entry-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:1.1rem;
+}
+.entry-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.entry-card::after{
+  content:"";position:absolute;inset:0 auto auto 0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .3s;
+}
+.entry-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8dafb}
+.entry-card:hover::after{width:100%}
+.entry-top{display:flex;align-items:center;gap:.7rem}
+.entry-icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;flex:none;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;
+}
+.entry-name{font-size:1.02rem;font-weight:700;margin:0}
+.entry-cat{font-size:.74rem;color:var(--ink-3);letter-spacing:.04em}
+.entry-desc{font-size:.88rem;color:var(--ink-2);margin:0;flex:1 1 auto}
+.entry-meta{display:flex;align-items:center;gap:.5rem;font-size:.78rem;color:var(--ink-3)}
+.badge{
+  display:inline-flex;align-items:center;gap:.3rem;
+  padding:.15rem .5rem;border-radius:6px;font-size:.72rem;font-weight:700;
+}
+.badge.safe{background:#e7f7ee;color:#0e7a4a}
+.badge.check{background:#fff4e5;color:#a05a00}
+.entry-actions{display:flex;align-items:center;gap:.5rem;margin-top:.2rem}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  padding:.42rem .72rem;border-radius:9px;font-size:.8rem;font-weight:700;
+  background:#f4f7fd;color:var(--ink-2);border:1px solid #e5ecf8;transition:.2s;
+}
+.mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#bcd4fa}
+.mini-btn.liked{background:#ffeef1;color:#c0264a;border-color:#fbd0d9}
+.mini-btn.saved{background:#eaf7ff;color:#0a6ea8;border-color:#bfe3f7}
+.entry-link{margin-left:auto;font-size:.82rem;font-weight:700;color:var(--brand-dark)}
+.entry-link:hover{text-decoration:underline}
+
+/* ===== Guide / feature cards ===== */
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem}
+.tip{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.tip .num{
+  font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  width:1.9rem;height:1.9rem;border-radius:10px;display:grid;place-items:center;margin-bottom:.8rem;
+}
+.tip h3{font-size:1.05rem;margin:0 0 .45rem}
+.tip p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* ===== Article blocks ===== */
+.article-flow{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.prose p{color:var(--ink-2);margin:0 0 1rem;font-size:.98rem}
+.prose h3{font-size:1.1rem;margin:1.6rem 0 .5rem}
+.figure-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);
+}
+.figure-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.85rem 1rem;font-size:.82rem;color:var(--ink-3)}
+.chips-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.pill{background:#fff;border:1px solid var(--line);padding:.3rem .7rem;border-radius:999px;font-size:.8rem;color:var(--ink-2)}
+
+/* ===== FAQ ===== */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.faq-item:hover{border-color:#c8dafb}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-weight:700;font-size:.96rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .ico{
+  width:1.6rem;height:1.6rem;flex:none;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.9rem;
+  transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(135deg,#1e3a8a,#2563eb 55%,#0ea5a4);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 44px rgba(37,99,235,.28);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta p{margin:0 auto 1.5rem;max-width:48ch;color:rgba(255,255,255,.9);font-size:.96rem}
+.cta .btn-white{background:#fff;color:var(--brand-dark)}
+.cta .btn-white:hover{background:#eef4ff;transform:translateY(-2px)}
+.cta .btn-outline{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.cta .btn-outline:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+
+/* ===== Footer ===== */
+.site-footer{background:#101a2e;color:#c4cee2;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.04em}
+.site-footer p{font-size:.86rem;color:#93a2bd;margin:0 0 .8rem;max-width:34ch}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.footer-links a{font-size:.86rem;color:#b4c1d8;transition:color .2s,padding-left .2s}
+.footer-links a:hover{color:#fff;padding-left:.25rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8492ad;
+}
+
+/* ===== Floating ===== */
+.toolbar{position:fixed;right:1rem;bottom:1.4rem;display:grid;gap:.55rem;z-index:60}
+.tool-btn{
+  width:2.9rem;height:2.9rem;border-radius:14px;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);display:grid;place-items:center;font-size:1rem;color:var(--brand-dark);
+  transition:transform .2s,background .2s;
+}
+.tool-btn:hover{transform:translateY(-3px);background:var(--brand-soft)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#16233c;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 12px 28px rgba(16,26,46,.34);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,46,.5);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:90;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(16,26,46,.35;);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.12rem}
+.modal p{margin:0 0 1.2rem;color:var(--ink-2);font-size:.92rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .article-flow{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 14px 30px rgba(27,36,52,.1);
+    display:none;
+  }
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav-link{padding:.75rem .9rem}
+  .hero{padding:2.6rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  .qlinks{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-wrap{margin-left:0;max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .entry-grid{grid-template-columns:1fr}
+  .cta{padding:2rem 1.2rem;border-radius:18px}
+  .toolbar{right:.7rem;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="网站入口 首页">
+      <span class="logo-mark" aria-hidden="true">入</span>
+      <span>网站入口<small>SAFE ENTRY HUB</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a class="nav-link active" href="#entries">入口总览</a></li>
+        <li><a class="nav-link" href="#guide">导航指南</a></li>
+        <li><a class="nav-link" href="#insight">入口解析</a></li>
+        <li><a class="nav-link" href="#faq">常见问题</a></li>
+        <li><a class="nav-link" href="#join">加入入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">聚合导航 · 一键直达</span>
+        <h1 id="hero-title">把常用的<em>网站入口</em>收进一个页面，访问更省心</h1>
+        <p class="hero-lead">网站入口是以分类聚合方式整理常用站点的直达导航平台。这里按使用场景归集办公、学习、资讯、工具与服务入口，提供安全状态提示、快捷复制链接与收藏管理，让每一次打开都更高效、更安心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">浏览入口总览</a>
+          <a class="btn btn-ghost" href="#guide">了解安全导航方法</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,280+</b><span>已校验入口链接</span></div>
+          <div class="stat"><b>18</b><span>使用场景分类</span></div>
+          <div class="stat"><b>24h</b><span>链接巡检周期</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="quick-title">
+        <h2 id="quick-title">今日高频入口</h2>
+        <p>按近期访问热度排序，点击即可前往。</p>
+        <div class="qlinks">
+          <a class="qlink" href="#entries"><i>办</i>政务办事入口</a>
+          <a class="qlink" href="#entries"><i>学</i>在线学习入口</a>
+          <a class="qlink" href="#entries"><i>财</i>财务报销入口</a>
+          <a class="qlink" href="#entries"><i>讯</i>行业资讯入口</a>
+          <a class="qlink" href="#entries"><i>云</i>云盘文件入口</a>
+          <a class="qlink" href="#entries"><i>服</i>客户服务入口</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="entries" class="alt" aria-labelledby="entries-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">ENTRY DIRECTORY</span>
+        <h2 id="entries-title">网站入口总览</h2>
+        <p>按场景筛选或输入关键词搜索，快速定位需要的网站入口。每个入口都标注了校验状态与更新日期，收藏后可随时回访。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="入口分类筛选">
+        <button class="chip active" data-cat="all">全部入口</button>
+        <button class="chip" data-cat="work">办公协同</button>
+        <button class="chip" data-cat="study">学习成长</button>
+        <button class="chip" data-cat="news">资讯媒体</button>
+        <button class="chip" data-cat="tool">实用工具</button>
+        <div class="search-wrap">
+          <input type="search" id="entrySearch" placeholder="搜索网站入口名称或用途" aria-label="搜索网站入口">
+        </div>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry-card" data-cat="work" data-name="企业协同办公入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#2563eb,#4f8bfa)">协</span>
+            <div><h3 class="entry-name">企业协同办公入口</h3><span class="entry-cat">办公协同</span></div>
+          </div>
+          <p class="entry-desc">统一进入审批、日程与任务板，适合团队日常协作与项目跟进，减少在多系统间来回切换。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-28</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞企业协同办公入口">♥ <span class="num">126</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="study" data-name="在线课程学习入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#0ea5a4,#22c3b4)">学</span>
+            <div><h3 class="entry-name">在线课程学习入口</h3><span class="entry-cat">学习成长</span></div>
+          </div>
+          <p class="entry-desc">汇集公开课、技能训练营与进度看板，学员可从一个入口登录多类课程平台，学习记录集中呈现。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-25</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞在线课程学习入口">♥ <span class="num">214</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="news" data-name="行业资讯聚合入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)">讯</span>
+            <div><h3 class="entry-name">行业资讯聚合入口</h3><span class="entry-cat">资讯媒体</span></div>
+          </div>
+          <p class="entry-desc">按行业与地域聚合新闻源、政策发布栏目与深度评论，支持一键跳转至原文页面，便于跟踪动态。</p>
+          <div class="entry-meta"><span class="badge check">待复核</span><span>更新于 2026-11-30</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞行业资讯聚合入口">♥ <span class="num">98</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="tool" data-name="云端文件管理入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">云</span>
+            <div><h3 class="entry-name">云端文件管理入口</h3><span class="entry-cat">实用工具</span></div>
+          </div>
+          <p class="entry-desc">快速登录网盘、共享文件夹与在线文档，支持复制入口链接到聊天窗口，方便多人协作时统一访问。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-27</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞云端文件管理入口">♥ <span class="num">176</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="work" data-name="财务报销服务入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">财</span>
+            <div><h3 class="entry-name">财务报销服务入口</h3><span class="entry-cat">办公协同</span></div>
+          </div>
+          <p class="entry-desc">集中处理发票查验、费用申请与借款结算等事项，入口旁提示办理时段，避免错过审核窗口。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-24</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞财务报销服务入口">♥ <span class="num">84</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="tool" data-name="数据看板分析入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">数</span>
+            <div><h3 class="entry-name">数据看板分析入口</h3><span class="entry-cat">实用工具</span></div>
+          </div>
+          <p class="entry-desc">用于打开经营分析、流量监测与报表系统，一次收藏即可在多台设备上同步访问入口地址。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-26</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞数据看板分析入口">♥ <span class="num">152</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="news" data-name="政务公告发布入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#334155,#64748b)">政</span>
+            <div><h3 class="entry-name">政务公告发布入口</h3><span class="entry-cat">资讯媒体</span></div>
+          </div>
+          <p class="entry-desc">提供办事指南、公告公示与在线咨询的直达路径，并附带办理前需准备的材料清单提示。</p>
+          <div class="entry-meta"><span class="badge safe">已校验</span><span>更新于 2026-11-29</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞政务公告发布入口">♥ <span class="num">67</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+
+        <article class="entry-card" data-cat="study" data-name="考试报名查询入口">
+          <div class="entry-top">
+            <span class="entry-icon" style="background:linear-gradient(135deg,#be123c,#fb7185)">考</span>
+            <div><h3 class="entry-name">考试报名查询入口</h3><span class="entry-cat">学习成长</span></div>
+          </div>
+          <p class="entry-desc">面向各类资格考试的报名、准考证打印与成绩查询，入口页会提示当期开放时间与注意事项。</p>
+          <div class="entry-meta"><span class="badge check">待复核</span><span>更新于 2026-11-22</span></div>
+          <div class="entry-actions">
+            <button class="mini-btn like-btn" aria-label="点赞考试报名查询入口">♥ <span class="num">133</span></button>
+            <button class="mini-btn save-btn" aria-pressed="false">☆ 收藏</button>
+            <a class="entry-link" href="#join">查看入口</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的网站入口，请尝试更换关键词或选择“全部入口”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">USAGE GUIDE</span>
+        <h2 id="guide-title">使用网站入口的四步法</h2>
+        <p>一个好的入口页不仅要方便，更要可靠。以下方法帮助您在日常使用中降低误入仿冒页面的风险。</p>
+      </div>
+      <div class="tips-grid">
+        <article class="tip">
+          <span class="num">1</span>
+          <h3>先确认入口来源</h3>
+          <p>从官方渠道、已收藏的书签或有信誉的导航平台进入，避免在陌生链接中直接输入账号信息。网站入口页面通常标注校验日期与来源字段，优先选择近期复核过的项目。</p>
+        </article>
+        <article class="tip">
+          <span class="num">2</span>
+          <h3>核对域名与证书</h3>
+          <p>打开目标站点后，查看地址栏域名拼写是否与预期一致，并确认页面启用了 HTTPS。若浏览器出现安全警告，请停止操作并通过官方入口重新进入。</p>
+        </article>
+        <article class="tip">
+          <span class="num">3</span>
+          <h3>按场景归类收藏</h3>
+          <p>将常用网站入口按工作、学习、工具等标签整理，收藏状态在列表中可直接切换。分类清晰后，查找时间明显缩短，也让不常用的入口更容易被识别与清理。</p>
+        </article>
+        <article class="tip">
+          <span class="num">4</span>
+          <h3>定期巡检与反馈</h3>
+          <p>入口地址可能因改版或迁移而变化。建议每月完整检查一次收藏夹，发现打不开或名称异常的链接时，及时通过反馈渠道提交，由运维人员进行复核修正。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insight-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">ENTRY INSIGHT</span>
+        <h2 id="insight-title">网站入口的形态与演进</h2>
+        <p>随着服务分散在不同系统之中，入口管理逐渐从“记住网址”转为“管理路径”，以下从三个角度说明这种变化。</p>
+      </div>
+      <div class="article-flow">
+        <div class="prose">
+          <h3>从浏览器书签到聚合入口</h3>
+          <p>早期的网站入口主要依赖浏览器书签，优点是轻便，缺点是无法在不同设备之间保持一致的分类结构，也难以判断链接是否仍然有效。聚合型入口把这些零散记录集中到统一页面，配合校验时间戳与失效提醒，使“能不能打开”变成可以提前预判的问题。</p>
+          <p>对于团队而言，聚合入口还承担了统一口径的作用：当多个成员访问同一个系统时，大家从同一处入口出发，减少因来源不同而产生的权限配置差异。这也是当前网站入口页面普遍提供收藏与复制链接功能的原因。</p>
+          <h3>入口的安全边界</h3>
+          <p>需要强调的是，网站入口本身只负责提供指向信息的便捷路径，并不替代目标站点的身份验证。用户在进入后仍须按目标平台的安全要求完成登录，避免在第三方页面填写密码。入口页面标注“已校验”仅表示链接可达性与域名匹配通过检测，与目标站点的服务能力无关。</p>
+          <p>近期常见的情况是仿冒入口通过相似域名获取信任，因此在入口页面中同时展示机构名称、用途说明与复核日期，能够显著提升辨别效率。一旦发现描述与目标页面不符，应立即停止使用并提交复核。</p>
+          <h3>多端一致的使用体验</h3>
+          <p>网站入口页面在手机与桌面端都能流畅浏览，筛选项、搜索框与卡片在窄屏下自动重排。收藏与点赞属于本地状态，便于个人梳理使用频率；对团队共享的入口清单，则建议由管理员统一维护，并保留版本说明，方便成员了解近期变更原因。</p>
+          <div class="chips-row">
+            <span class="pill">直达链接</span>
+            <span class="pill">分类导航</span>
+            <span class="pill">校验状态</span>
+            <span class="pill">快捷收藏</span>
+            <span class="pill">多端适配</span>
+          </div>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="电脑屏幕上展示多个网站入口与数据面板，用于入口导航管理" loading="lazy" width="1200" height="750">
+          <figcaption>入口页面将分散的系统地址组织为可视化的分类目录，便于快速定位与复核。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于网站入口的常见问题</h2>
+        <p>以下问题整理自日常咨询，点击可展开查看详细说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网站入口页面的链接是实时的吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>入口链接会按周期进行可达性检测，并在卡片上标注最近一次复核日期。由于目标站点可能临时维护或调整地址，建议在重要操作前确认状态，若发现异常可通过页面底部的反馈渠道提交。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在入口页面收藏后，换设备还能看到吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>当前收藏状态保存在浏览器本地，便于即时切换与筛选。若需要跨设备同步，可使用浏览器自带的书签同步功能，或通过复制链接把入口地址发送到自己的其他终端。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一个入口是否可信？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可从三点观察：入口是否来自官方渠道或老牌导航平台；卡片中的名称、用途与机构信息是否与目标页面一致；打开后是否出现与用途无关的弹窗或诱导填写。遇到异常应立即退出并更换入口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以提交我们团队自己的入口吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>可以。通过“加入入口”按钮打开提交说明，填写入口名称、用途、适用人群与联系信息即可。提交后会经过人工复核，确认链接有效且描述准确后再上线展示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <h2 id="join-title">让常用网站入口更整齐地出现在一个页面</h2>
+        <p>无论您是个人整理常用站点，还是团队统一维护系统访问入口，都可以从这里开始建立清晰的导航结构。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-white" href="#entries">返回入口总览</a>
+          <button class="btn btn-outline" id="submitBtn">提交入口申请</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3 id="footer-title">网站入口</h3>
+        <p>专注于网站入口的分类聚合与安全提示，帮助用户以更快、更稳妥的方式抵达目标站点。</p>
+        <p>本站仅提供入口信息与状态标注，不参与目标站点的登录与交易流程。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul class="footer-links">
+          <li><a href="#entries">入口总览</a></li>
+          <li><a href="#guide">导航指南</a></li>
+          <li><a href="#insight">入口解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用分类</h3>
+        <ul class="footer-links">
+          <li><a href="#entries">办公协同入口</a></li>
+          <li><a href="#entries">学习成长入口</a></li>
+          <li><a href="#entries">资讯媒体入口</a></li>
+          <li><a href="#entries">实用工具入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul class="footer-links">
+          <li><a href="#join">加入网站入口</a></li>
+          <li><a href="#faq">校验规则</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 网站入口 保留所有权利</span>
+      <span>最近巡检：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toolbar" aria-label="快捷工具">
+  <button class="tool-btn" id="copyLink" aria-label="复制当前页面链接" title="复制链接">⧉</button>
+  <button class="tool-btn" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交网站入口</h3>
+    <p>请在申请中写明入口名称、用途说明、目标地址与联系邮箱。提交后工作人员会在三个工作日内完成复核，并通过邮箱告知结果。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">稍后再说</button>
+      <button class="btn btn-primary" id="modalConfirm">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      mainNav.querySelectorAll('.nav-link').forEach(function(l){l.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.entry-card'));
+  var searchInput = document.getElementById('entrySearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = currentCat === 'all' || card.getAttribute('data-cat') === currentCat;
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var kwMatch = kw === '' || text.indexOf(kw) !== -1;
+      var show = catMatch && kwMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        numEl.textContent = n - 1;
+        btn.classList.remove('liked');
+      }else{
+        numEl.textContent = n + 1;
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在本地快速回访' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('当前页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制浏览器地址栏中的链接');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 提交入口弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('show'); }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    closeModal();
+    showToast('已记录提交说明，请按提示补充入口资料');
+  });
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 卡片入场动效（克制） */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    cards.forEach(function(card){
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(14px)';
+      card.style.transition = 'opacity .5s ease, transform .5s ease';
+      io.observe(card);
+    });
+  }
+})();
+</script>
+</body>
+</html>
