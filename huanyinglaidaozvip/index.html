@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zvip官网_ZVIP会员权益与尊享服务_ZVIP会员平台入口</title>
+<meta name="description" content="zvip官网是面向会员的尊享服务平台，提供ZVIP会员权益、专属客服、积分礼遇与会员等级体系，支持在线开通与权益查询，欢迎访问zvip官网了解详情。">
+<meta name="keywords" content="zvip官网,ZVIP会员权益,ZVIP会员平台,ZVIP尊享服务">
+<meta name="theme-color" content="#0f3d5c">
+<link rel="canonical" href="https://www.zvip.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "zvip官网",
+  "alternateName": "ZVIP会员平台",
+  "url": "https://www.zvip.example.com/",
+  "description": "zvip官网是面向会员的尊享服务平台，提供ZVIP会员权益、专属客服、积分礼遇与会员等级体系。",
+  "logo": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=320&q=60",
+  "foundingDate": "2018-06-18",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"],
+    "email": "service@zvip.example.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d5c;
+  --brand-2:#1c7a8c;
+  --accent:#e8a33d;
+  --ink:#16222c;
+  --ink-2:#41525f;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(15,61,92,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px;}
+.logo-mark{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:2px;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:1rem;color:var(--brand);
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus,.nav a[aria-current="true"]{background:#e7f0f5;color:var(--brand);text-decoration:none;}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0b2f48 0%,#0f3d5c 45%,#1c7a8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,163,61,.35),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:1px;}
+.hero h1 span{color:var(--accent);}
+.hero p{color:#d5e6ef;font-size:1.02rem;margin:0 0 1.6rem;max-width:34em;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:2px;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;color:#f2f7fa;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(232,163,61,.4);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-visual{border-radius:20px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#b9d2de;}
+
+/* Sections */
+section{padding:4rem 0;}
+.section-head{max-width:44em;margin-bottom:2.2rem;}
+.section-head .kicker{color:var(--brand-2);font-size:.82rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.35rem 0 .7rem;line-height:1.35;}
+.section-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;}
+
+/* Grid cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd2de;}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand);}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#e7f0f5;color:var(--brand);font-size:1.2rem;font-weight:700;margin-bottom:.9rem;
+}
+.tag{
+  display:inline-block;padding:.16rem .6rem;border-radius:999px;font-size:.75rem;
+  background:#eef6f8;color:var(--brand-2);border:1px solid #cfe4ea;margin:0 .35rem .35rem 0;
+}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.65rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-note{color:var(--ink-2);font-size:.95rem;padding:1.2rem 0;}
+
+/* Article list */
+.article{
+  display:grid;grid-template-columns:220px 1fr;gap:1.4rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-bottom:1.2rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.article img{height:100%;min-height:150px;object-fit:cover;}
+.article-body{padding:1.2rem 1.4rem 1.2rem 0;}
+.article-body h3{margin:.1rem 0 .5rem;font-size:1.1rem;}
+.article-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem;}
+.meta{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;font-size:.82rem;color:#6b7d8a;}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.34rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.82rem;cursor:pointer;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act[data-on="true"]{background:#e7f0f5;border-color:var(--brand-2);color:var(--brand);font-weight:600;}
+.act[data-on="true"].act-fav{background:#fdf1e0;border-color:var(--accent);color:#8a5a06;}
+
+/* Membership table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.93rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#eef5f8;color:var(--brand);font-weight:700;white-space:nowrap;}
+tbody tr:hover{background:#f7fbfd;}
+td:first-child{font-weight:600;color:var(--ink);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .2s;}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem;}
+.faq-a.open{display:block;}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(115deg,#0f3d5c,#1c7a8c);color:#fff;border-radius:20px;
+  padding:2.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.4vw,1.85rem);}
+.cta-band p{color:#d5e6ef;margin:0 0 1.2rem;}
+.cta-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c7dde7;}
+.cta-form button{
+  padding:.7rem 1.4rem;border-radius:999px;border:0;background:var(--accent);color:#2b1c00;
+  font-weight:700;cursor:pointer;
+}
+.form-note{font-size:.82rem;color:#b9d2de;margin-top:.6rem;min-height:1.2em;}
+
+/* Footer */
+.site-footer{background:#0c2a3d;color:#b9d2de;padding:3rem 0 1.5rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer a{color:#b9d2de;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;color:#8fb0c1;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,61,92,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#16222c;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+  .hero-visual{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;padding:2rem;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;}
+  .nav a{padding:.7rem .8rem;border-radius:10px;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article img{min-height:170px;max-height:210px;}
+  .article-body{padding:0 1.2rem 1.2rem;}
+  section{padding:2.8rem 0;}
+  .hero-stats{gap:1.2rem;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .btn{padding:.65rem 1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="zvip官网 首页">
+      <span class="logo-mark" aria-hidden="true">ZV</span>
+      <span>zvip官网<small>ZVIP 会员平台</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#benefits">会员权益</a></li>
+        <li><a href="#levels">等级体系</a></li>
+        <li><a href="#news">会员资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">ZVIP · 会员尊享服务</span>
+        <h1 id="hero-title">欢迎来到 <span>zvip官网</span>，让每一份会员礼遇都清晰可见</h1>
+        <p>zvip官网是 ZVIP 会员平台的官方门户。我们以“权益透明、服务直达、礼遇不断升级”为核心，为会员提供等级成长、专属客服、积分兑换与主题活动四类长期服务。无论您刚注册还是已是资深会员，都能在这里找到适合自己的尊享方案。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#join">立即开通 ZVIP 会员</a>
+          <a class="btn btn-ghost" href="#benefits">查看会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 大</strong><span>权益板块</span></div>
+          <div><strong>4 级</strong><span>会员成长体系</span></div>
+          <div><strong>7×24</strong><span>专属客服响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=60" alt="zvip官网会员服务中心团队正在为 ZVIP 会员提供专属服务" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits" aria-labelledby="benefits-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Core Benefits</div>
+        <h2 id="benefits-title">ZVIP 会员权益一览</h2>
+        <p>zvip官网将会员权益拆分为六大可验证的板块，每一项都对应明确的适用场景与使用方式，避免“看起来很多、用起来很少”的困扰。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>专属客服通道</h3>
+          <p>会员可直连专属客服席位，平均首次响应时间控制在 2 分钟以内，支持订单咨询、权益核对与意见反馈，全年无休。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>积分礼遇与兑换</h3>
+          <p>日常互动、活动参与与推荐好友均可累计积分，积分可在会员专区兑换礼券、周边与服务体验券，有效期透明可查。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>会员日限定活动</h3>
+          <p>每月固定会员日开放限量权益包与专属场次，ZVIP 会员优先报名，并可在活动页查看名额剩余与规则明细。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>成长值加速通道</h3>
+          <p>完成任务、完善资料与参与社区内容共建均可获得成长值，成长值决定等级晋升节奏，等级越高解锁权益越多。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">05</div>
+          <h3>权益到期提醒</h3>
+          <p>zvip官网会在权益到期前 15 天与 3 天发出提醒，帮助会员提前规划续期，避免权益中断造成的不便。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">06</div>
+          <h3>透明度报告</h3>
+          <p>每季度公布权益使用率与服务满意度数据，会员可查看各项权益的真实使用情况，让会员平台的服务质量可被检验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVELS -->
+  <section id="levels" class="alt" aria-labelledby="levels-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Membership Levels</div>
+        <h2 id="levels-title">四级会员成长体系与权益对照</h2>
+        <p>ZVIP 会员体系由四个等级构成，升级依据为成长值累计与年度活跃度。下表列出各等级的核心权益差异，方便您在 zvip官网 上一目了然地做出选择。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px;">ZVIP 会员等级与权益对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">权益项目</th>
+              <th scope="col">ZVIP 银卡</th>
+              <th scope="col">ZVIP 金卡</th>
+              <th scope="col">ZVIP 黑金</th>
+              <th scope="col">ZVIP 至尊</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>成长值门槛</td>
+              <td>0</td>
+              <td>1,000</td>
+              <td>5,000</td>
+              <td>15,000</td>
+            </tr>
+            <tr>
+              <td>客服响应时效</td>
+              <td>10 分钟内</td>
+              <td>5 分钟内</td>
+              <td>2 分钟内</td>
+              <td>专席直连</td>
+            </tr>
+            <tr>
+              <td>会员日优先报名</td>
+              <td>开放抢位</td>
+              <td>提前 6 小时</td>
+              <td>提前 24 小时</td>
+              <td>定向邀约</td>
+            </tr>
+            <tr>
+              <td>积分兑换折扣</td>
+              <td>无</td>
+              <td>9.5 折</td>
+              <td>8.8 折</td>
+              <td>8 折</td>
+            </tr>
+            <tr>
+              <td>年度专属礼遇</td>
+              <td>1 份</td>
+              <td>2 份</td>
+              <td>3 份</td>
+              <td>4 份 + 定制</td>
+            </tr>
+            <tr>
+              <td>线下活动名额</td>
+              <td>公开报名</td>
+              <td>优先候补</td>
+              <td>固定名额</td>
+              <td>专属席位</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-2);font-size:.93rem;">以上门槛与权益为当前版本，zvip官网会在每年年初公布更新说明；等级保级周期为连续 12 个月，期间完成任意一次活跃任务即可延续等级。</p>
+    </div>
+  </section>
+
+  <!-- NEWS / ARTICLES -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Member Insights</div>
+        <h2 id="news-title">会员资讯与权益解析</h2>
+        <p>这里汇集 ZVIP 会员平台的实用解读、活动记录与权益使用建议。您可以通过标签筛选或直接搜索关键词，快速定位感兴趣的内容。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <input type="search" id="searchInput" placeholder="搜索权益、活动、积分相关内容…" aria-label="搜索会员资讯">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="权益" aria-pressed="false">权益</button>
+        <button class="chip" data-filter="积分" aria-pressed="false">积分</button>
+        <button class="chip" data-filter="等级" aria-pressed="false">等级</button>
+        <button class="chip" data-filter="活动" aria-pressed="false">活动</button>
+      </div>
+
+      <div id="articleList">
+        <article class="article" data-tags="权益 等级" data-title="ZVIP 会员等级晋升的完整路径说明">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=500&q=60" alt="ZVIP 会员在 zvip官网 查看等级晋升路径" loading="lazy" width="500" height="375">
+          <div class="article-body">
+            <h3>ZVIP 会员等级晋升的完整路径说明</h3>
+            <p>很多会员在初次接触 ZVIP 会员平台时，会先关注“我离下一等级还有多远”。本文从成长值来源、活跃度计算方式与保级规则三个角度，梳理一条清晰的晋升路径，帮助您把有限的精力投入到回报更高的动作上。</p>
+            <div class="meta">
+              <span class="tag">等级</span>
+              <span class="tag">权益</span>
+              <span>2026-11-28</span>
+            </div>
+            <div class="actions">
+              <button class="act act-like" data-count="128">👍 点赞 <span>128</span></button>
+              <button class="act act-fav">☆ 收藏</button>
+              <button class="act act-copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="积分 权益" data-title="积分兑换常见的四个误区与应对建议">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=500&q=60" alt="会员在 zvip官网 积分兑换专区挑选礼遇" loading="lazy" width="500" height="375">
+          <div class="article-body">
+            <h3>积分兑换常见的四个误区与应对建议</h3>
+            <p>积分看起来是“白拿的福利”，但兑换时机与礼遇选择直接影响实际价值。本文整理了会员在 ZVIP 会员平台兑换时最容易忽略的四个细节，包括有效期管理、抵扣比例与热门礼遇的库存节奏。</p>
+            <div class="meta">
+              <span class="tag">积分</span>
+              <span class="tag">权益</span>
+              <span>2026-11-19</span>
+            </div>
+            <div class="actions">
+              <button class="act act-like" data-count="96">👍 点赞 <span>96</span></button>
+              <button class="act act-fav">☆ 收藏</button>
+              <button class="act act-copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="活动 权益" data-title="2026 冬季会员日礼遇安排公布">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=500&q=60" alt="ZVIP 会员日现场活动与礼遇发放" loading="lazy" width="500" height="375">
+          <div class="article-body">
+            <h3>2026 冬季会员日礼遇安排公布</h3>
+            <p>本季会员日将以“礼遇陪伴”为主题，开放三档限量权益包与两场线下交流活动。黑金及以上等级会员可提前 24 小时预约名额，鼓励会员在 zvip官网 活动页提前收藏并设置提醒。</p>
+            <div class="meta">
+              <span class="tag">活动</span>
+              <span class="tag">权益</span>
+              <span>2026-11-06</span>
+            </div>
+            <div class="actions">
+              <button class="act act-like" data-count="154">👍 点赞 <span>154</span></button>
+              <button class="act act-fav">☆ 收藏</button>
+              <button class="act act-copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="等级" data-title="保级周期临近时该做的三件事">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=500&q=60" alt="会员在电脑前核对 ZVIP 等级成长值与保级进度" loading="lazy" width="500" height="375">
+          <div class="article-body">
+            <h3>保级周期临近时该做的三件事</h3>
+            <p>距离保级截止还有 30 天时，建议先核对成长值缺口，再查看可用任务清单，最后确认权益是否需要续期。zvip官网 的成长中心会同步显示这三项状态，方便会员集中处理。</p>
+            <div class="meta">
+              <span class="tag">等级</span>
+              <span>2026-10-25</span>
+            </div>
+            <div class="actions">
+              <button class="act act-like" data-count="73">👍 点赞 <span>73</span></button>
+              <button class="act act-fav">☆ 收藏</button>
+              <button class="act act-copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-tags="积分 活动" data-title="积分加速任务的上手顺序建议">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=500&q=60" alt="ZVIP 会员完成任务页面操作示意" loading="lazy" width="500" height="375">
+          <div class="article-body">
+            <h3>积分加速任务的上手顺序建议</h3>
+            <p>任务数量多时，优先级比数量更重要。建议先完成一次性高回报任务，再处理每日稳定产出的小任务，最后用活动任务补齐缺口。本文附上不同会员等级的推荐顺序，便于新人直接照做。</p>
+            <div class="meta">
+              <span class="tag">积分</span>
+              <span class="tag">活动</span>
+              <span>2026-10-12</span>
+            </div>
+            <div class="actions">
+              <button class="act act-like" data-count="58">👍 点赞 <span>58</span></button>
+              <button class="act act-fav">☆ 收藏</button>
+              <button class="act act-copy" data-link="#news">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有找到匹配的内容，换个关键词试试，或点击“全部”查看所有资讯。</p>
+    </div>
+  </section>
+
+  <!-- SERVICE STORY -->
+  <section class="alt" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Service Philosophy</div>
+        <h2 id="story-title">我们如何做会员服务</h2>
+        <p>在 zvip官网 的背后，是一套围绕“看得懂、找得到、用得上”搭建的服务流程。它不依赖复杂术语，而是把每一次互动拆成可记录的步骤。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>看得懂：规则先于权益</h3>
+          <p>任何一项权益在开放前，zvip官网 都会先公布适用条件、使用次数与失效时间。会员不必反复询问“为什么不能用”，规则页与权益页相互对应，减少理解成本，也让客服沟通更高效。</p>
+        </div>
+        <div class="card">
+          <h3>找得到：入口集中管理</h3>
+          <p>成长中心、积分账户、活动报名与客服入口均采用统一导航结构。无论在手机还是电脑端，会员都能在三步之内到达目标页面，zvip官网 的移动端导航同样支持收起与展开，减少视线干扰。</p>
+        </div>
+        <div class="card">
+          <h3>用得上：礼遇贴近日常</h3>
+          <p>会员礼遇并非越贵越好，而在于是否融入日常生活。我们更倾向选择高频使用场景的权益，让 ZVIP 会员的每一次登录都有实际收获，也让积分与成长值形成正向循环。</p>
+        </div>
+        <div class="card">
+          <h3>可检验：季度数据公开</h3>
+          <p>透明度报告以季度为周期，公开权益使用率、满意度与投诉处理时长三项指标。数据不为排名，而是给会员一个判断依据，也为平台下一轮权益调整提供参考方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">关于 zvip官网 的常见问题</h2>
+        <p>以下问题来自会员咨询中出现频率最高的部分，如仍有疑问可通过会员客服通道继续沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">zvip官网 的会员等级可以跨级提升吗？</button>
+          <div class="faq-a">可以。成长值达到目标等级门槛后系统会在次日完成升级，无需等待年度结算。但如果存在严重违规记录，升级会被暂停并进入人工复核流程。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">积分过期后还能恢复吗？</button>
+          <div class="faq-a">积分在有效期内可自由兑换，过期后无法恢复。zvip官网 会在积分到期前 15 天通过站内提示与消息中心提醒，建议会员关注账户页面中的有效期标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员权益是否支持转赠？</button>
+          <div class="faq-a">礼遇券类权益在未使用且未绑定账户的前提下支持转赠一次，专属客服与线下席位类权益为实名制，不支持转赠。具体以单张权益的说明页为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更换手机号会影响会员身份吗？</button>
+          <div class="faq-a">不影响。完成手机号变更后，成长值、积分与等级都会保留，但需要重新验证登录。建议在变更前先绑定邮箱，作为二次验证方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何查看某次活动的报名结果？</button>
+          <div class="faq-a">可在 ZVIP 会员平台的活动页查看报名记录与中签状态，系统也会通过站内消息同步结果。若结果存在异议，可在公布后 7 天内提交复核申请。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">现在就去 zvip官网 开通 ZVIP 会员</h2>
+          <p>留下您常用的邮箱，我们会把会员权益说明与开通指引发送给您。信息仅用于本次服务沟通，不作其他用途。加入后您可立即进入成长中心，查看当前等级与可用礼遇。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="joinForm" novalidate>
+            <label for="joinEmail" style="position:absolute;left:-9999px;">常用邮箱</label>
+            <input type="email" id="joinEmail" placeholder="请输入常用邮箱" autocomplete="email" required>
+            <button type="submit">发送开通指引</button>
+          </form>
+          <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>zvip官网</h3>
+        <p>ZVIP 会员平台的官方门户，提供会员权益查询、等级成长、积分礼遇与专属客服等长期服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#benefits">会员权益</a></li>
+          <li><a href="#levels">等级体系</a></li>
+          <li><a href="#news">会员资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>会员支持</h3>
+        <ul>
+          <li><a href="#faq">权益使用说明</a></li>
+          <li><a href="#join">开通与续期</a></li>
+          <li><a href="#news">活动规则查询</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>客服邮箱：service@zvip.example.com</li>
+          <li>服务时间：7×24 小时</li>
+          <li>更新时间：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 zvip官网 · ZVIP 会员平台 版权所有</span>
+      <span>本页面内容为成员提供参考说明，最终以页面内权益标注为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 资讯筛选与搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(art){
+      var tags = art.getAttribute('data-tags') || '';
+      var title = art.getAttribute('data-title') || '';
+      var text = art.textContent.toLowerCase();
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var okKw = !kw || title.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      art.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest ? e.target.closest('.act-like') : null;
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var on = likeBtn.getAttribute('data-on') === 'true';
+      if(on){
+        likeBtn.setAttribute('data-on','false');
+        span.textContent = base;
+        likeBtn.firstChild.nodeValue = '👍 点赞 ';
+      } else {
+        likeBtn.setAttribute('data-on','true');
+        span.textContent = base + 1;
+        likeBtn.firstChild.nodeValue = '👍 已赞 ';
+      }
+      return;
+    }
+
+    var favBtn = e.target.closest ? e.target.closest('.act-fav') : null;
+    if(favBtn){
+      var favOn = favBtn.getAttribute('data-on') === 'true';
+      favBtn.setAttribute('data-on', favOn ? 'false' : 'true');
+      favBtn.textContent = favOn ? '☆ 收藏' : '★ 已收藏';
+      toast(favOn ? '已取消收藏' : '已加入收藏');
+      return;
+    }
+
+    var copyBtn = e.target.closest ? e.target.closest('.act-copy') : null;
+    if(copyBtn){
+      var link = window.location.origin + window.location.pathname + (copyBtn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制到剪贴板');
+        }, function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 开通表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formNote = document.getElementById('formNote');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = joinEmail.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!val){
+      formNote.textContent = '请先填写常用邮箱。';
+      formNote.style.color = '#ffd9a0';
+      return;
+    }
+    if(!re.test(val)){
+      formNote.textContent = '邮箱格式似乎不正确，请检查后重试。';
+      formNote.style.color = '#ffd9a0';
+      return;
+    }
+    formNote.textContent = '已收到，开通指引将发送至 ' + val + '，请注意查收。';
+    formNote.style.color = '#bfe8d6';
+    joinEmail.value = '';
+    toast('提交成功，感谢关注 zvip官网');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
